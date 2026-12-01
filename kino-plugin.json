@@ -1,0 +1,40 @@
+{
+  "id": "xasiat",
+  "name": "Xasiat",
+  "version": "1.0.1",
+  "apiVersion": 6,
+  "entry": "plugin.js",
+  "description": "Asian/JAV de xasiat.ws (solo adultos). Recientes, Uncensored, JAV, Amateur, China & Taiwan, Korea. MP4 progresivo directo (teléfono y TV). Sin embeds de anuncios.",
+  "author": "Hotaru Yume",
+  "creator": "hotaruyume",
+  "homepage": "https://www.xasiat.ws",
+  "hosts": [
+    "xasiat.ws",
+    "*.xasiat.ws",
+    "xasiat.com",
+    "*.xasiat.com",
+    "xascdn.li",
+    "*.xascdn.li",
+    "pic.xascdn.li",
+    "static.xascdn.li"
+  ],
+  "streamHosts": "any",
+  "capabilities": [
+    "search",
+    "home",
+    "browse",
+    "resolve"
+  ],
+  "categories": [
+    "adult"
+  ],
+  "color": "#1F3FD6",
+  "icon": "icon.png",
+  "theme": {
+    "accent": "#1F3FD6",
+    "onAccent": "#FFFFFF",
+    "background": "#0D0D12",
+    "surface": "#16161F",
+    "highlight": "#5B7CFF"
+  }
+}
